@@ -17,19 +17,9 @@
 <header><div class="bar"><a class="wordmark" href="index.html#home">Lila Ballav Bhusal</a>
 <nav aria-label="Main navigation"><a href="index.html#research">Research</a><a href="index.html#projects">Data &amp; Software</a><a href="cv.html">CV</a></nav>
 <button id="themeToggle" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode"><span aria-hidden="true">◐</span></button></div></header>
-<main id="main"><section class="inner"><h1>Curriculum vitae</h1><p>Lila Ballav Bhusal, PhD</p><p id="cv-status">The revised CV will be available here.</p>
-<a id="cv-download" href="files/CV_Lila_Ballav_Bhusal.pdf" hidden>Download CV (PDF)</a>
-<script>
-(async () => {
-  const link = document.getElementById('cv-download');
-  try {
-    const response = await fetch(link.href, {method: 'HEAD', cache: 'no-store'});
-    if (response.ok && response.headers.get('content-type')?.includes('application/pdf')) {
-      link.hidden = false;
-      document.getElementById('cv-status').hidden = true;
-    }
-  } catch { /* Keep the availability message visible while offline. */ }
-})();
-</script></section></main>
+<main id="main"><section class="inner cv-page"><h1>Curriculum vitae</h1>
+<div id="cv-document"></div>
+<noscript><a href="https://docs.google.com/document/d/e/2PACX-1vTZ9EjQIgtwFUbrCyjGd9KRHh7Zd5UXpps09AiPESA_kMsu8OsmfNdgmfwr5Zh7vP3tFF08Td2mSWs6/pub?embedded=true">Read the current CV</a></noscript>
+</section></main>
 <footer><span>Lila Ballav Bhusal · Japan</span><a href="index.html#contact">Contact</a></footer>
 <script src="script.js"></script></body></html>
