@@ -80,6 +80,17 @@ footer {border-top:1px solid var(--rule);padding:24px 0 36px;justify-content:spa
 .credentials {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,3vw,42px);margin:28px 0}
 .credentials section {border-top:1px solid var(--heading);padding-top:12px}
 .credentials h2 {font:650 clamp(23px,2.1vw,28px)/1.2 var(--sans);letter-spacing:-.025em;color:var(--heading);margin-bottom:16px}
+.credentials #memberships {grid-column:1 / -1}
+.society-list {
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));
+  gap:.5rem clamp(22px,3vw,42px);
+  font-size:16px;
+  line-height:1.45;
+}
 .credential + .credential {margin-top:14px}
 .credential strong {display:block;color:var(--heading);font-size:19px;line-height:1.3;font-weight:650;margin-bottom:4px}
 .credential p {font-size:16px;line-height:1.43;margin:0}
